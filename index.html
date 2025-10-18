@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌤️ Волшебная Погодная Карточка - Мастер-класс</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>WEATHER API</h1>
+        
+        <!-- Поиск города -->
+        <div class="search-section">
+            <h3>🔍 Найди свой город</h3>
+            <div class="search-container">
+                <input type="text" id="cityInput" placeholder="Введите название города..." maxlength="50">
+                <button class="search-btn" onclick="searchWeather()">🌤️ Узнать погоду</button>
+                <button class="location-btn" onclick="getCurrentLocation()">📍 Мое местоположение</button>
+            </div>
+        </div>
+        
+        <!-- Основная погодная карточка -->
+        <div class="weather-card" id="weatherCard">
+            <div class="weather-header">
+                <h2 id="cityName">Выберите город</h2>
+                <div class="date" id="currentDate"></div>
+            </div>
+            
+            <div class="weather-main">
+                <div class="weather-icon" id="weatherIcon">🌤️</div>
+                <div class="temperature">
+                    <span id="temperature">--</span>
+                    <span class="unit">°C</span>
+                </div>
+                <div class="weather-description" id="weatherDescription">Нажмите поиск</div>
+            </div>
+            
+            <div class="weather-details">
+                <div class="detail-item">
+                    <div class="detail-icon">💨</div>
+                    <div class="detail-text">
+                        <div class="detail-label">Ветер</div>
+                        <div class="detail-value" id="windSpeed">-- м/с</div>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <div class="detail-icon">💧</div>
+                    <div class="detail-text">
+                        <div class="detail-label">Влажность</div>
+                        <div class="detail-value" id="humidity">--%</div>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <div class="detail-icon">👁️</div>
+                    <div class="detail-text">
+                        <div class="detail-label">Видимость</div>
+                        <div class="detail-value" id="visibility">-- км</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Статус -->
+        <div id="status" class="status-area">Добро пожаловать! 🌤️</div>
+    </div>
+    
+    <!-- Подключаем модули в правильном порядке -->
+    <script src="weather-api.js"></script>
+    <script src="animations.js"></script>
+    <script src="sounds.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
+
